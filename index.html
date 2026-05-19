@@ -25,11 +25,8 @@
       --shadow-md:   0 6px 24px rgba(122,30,30,0.12);
       --shadow-lg:   0 16px 48px rgba(122,30,30,0.16);
     }
-
     html { scroll-behavior: smooth; }
-
     * { box-sizing: border-box; }
-
     body {
       font-family: 'Montserrat', sans-serif;
       line-height: 1.75;
@@ -37,8 +34,6 @@
       color: var(--text);
       margin: 0;
     }
-
-    /* ─── HEADER ─── */
     header {
       background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 50%, var(--secondary) 100%);
       color: white;
@@ -105,8 +100,6 @@
       letter-spacing: 1px;
       backdrop-filter: blur(8px);
     }
-
-    /* ─── ORNAMENT DIVIDER ─── */
     .header-ornament {
       width: 100%;
       height: 60px;
@@ -114,8 +107,6 @@
       clip-path: ellipse(55% 100% at 50% 100%);
       margin-top: -1px;
     }
-
-    /* ─── MAIN CONTAINER ─── */
     .main-container {
       max-width: 1280px;
       margin: 0 auto 60px;
@@ -124,8 +115,6 @@
       border-radius: 0 0 16px 16px;
       box-shadow: var(--shadow-lg);
     }
-
-    /* ─── NAVIGATION ─── */
     .tabs-navigation {
       display: flex;
       justify-content: center;
@@ -175,8 +164,6 @@
       animation: fadeIn 0.4s ease;
     }
     @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
-
-    /* ─── TYPOGRAPHY ─── */
     h3 {
       font-family: 'Playfair Display', serif;
       color: var(--primary);
@@ -212,11 +199,7 @@
     }
     p, li { font-size: 0.95rem; }
     strong { color: var(--primary-dark); }
-
-    /* ─── CONTENT BLOCKS ─── */
     .content-block { margin-bottom: 54px; }
-
-    /* ─── TABLES ─── */
     .table-container { overflow-x: auto; margin: 20px 0; }
     .caption { font-style: italic; font-size: 0.85rem; color: var(--text-light); margin-bottom: 6px; }
     table {
@@ -240,8 +223,6 @@
     }
     tr:nth-child(even) td { background-color: var(--beige); }
     tr:hover td { background-color: #f5e8d8; transition: background 0.2s; }
-
-    /* ─── CLIL GRID ─── */
     .clil-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; margin-top: 20px; }
     .clil-card {
       background: linear-gradient(135deg, var(--beige) 0%, var(--cream) 100%);
@@ -251,8 +232,6 @@
       box-shadow: var(--shadow-sm);
     }
     .clil-card h5 { margin: 0 0 8px; color: var(--primary); font-size: 0.9rem; }
-
-    /* ─── 5E VISUAL ─── */
     .e5-visual {
       display: flex;
       justify-content: space-around;
@@ -272,8 +251,6 @@
     }
     .e5-visual span { opacity: 0.9; }
     .e5-visual span:hover { opacity: 1; letter-spacing: 2px; transition: letter-spacing 0.2s; }
-
-    /* ─── REC GRID ─── */
     .rec-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
     .rec-item {
       background: var(--beige);
@@ -282,12 +259,8 @@
       border-radius: 10px;
       box-shadow: var(--shadow-sm);
     }
-
-    /* ─── GLOSSARY ─── */
     .glossary-list dt { font-weight: 700; color: var(--accent); margin-top: 16px; font-size: 1rem; }
     .glossary-list dd { margin-left: 20px; color: var(--text-light); }
-
-    /* ─── MODULE HEADER ─── */
     .module-header {
       display: flex;
       flex-direction: column;
@@ -337,8 +310,6 @@
     .btn:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
     .btn-pdf { background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; }
     .btn-materials { background: linear-gradient(135deg, var(--accent), var(--accent-light)); color: white; }
-
-    /* ─── OBJECTIVES ─── */
     .objectives-block { margin-bottom: 40px; }
     .objectives-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin-top: 14px; }
     .obj-card {
@@ -351,8 +322,6 @@
     }
     .obj-card h4 { margin-top: 0; color: var(--secondary); border-bottom: 1px solid var(--beige-dark); padding-bottom: 8px; }
     .obj-card ul { padding-left: 18px; margin-bottom: 0; }
-
-    /* ─── STAGE BLOCKS ─── */
     .stage-block { margin-bottom: 44px; }
     .stage-title {
       padding: 12px 20px;
@@ -373,7 +342,6 @@
     .stage-explain  { background: linear-gradient(135deg, #7a2d94, #9b47b2); }
     .stage-elaborate{ background: linear-gradient(135deg, #178068, #24a888); }
     .stage-evaluate { background: linear-gradient(135deg, var(--primary), var(--secondary)); }
-
     .time-col {
       white-space: nowrap;
       font-weight: 700;
@@ -382,8 +350,6 @@
       width: 110px;
       font-size: 0.82rem;
     }
-
-    /* ─── MATERIALS ─── */
     .materials-block {
       margin-top: 56px;
       padding-top: 32px;
@@ -405,8 +371,6 @@
       cursor: zoom-in;
     }
     .materials-grid img:hover { transform: scale(1.04); box-shadow: var(--shadow-lg); }
-
-    /* ─── MODAL ─── */
     .modal {
       display: none;
       position: fixed;
@@ -437,8 +401,6 @@
     }
     .close-modal:hover { color: white; }
     @keyframes zoomIn { from { transform: scale(0.85); opacity: 0; } to { transform: scale(1); opacity: 1; } }
-
-    /* ─── DIAGNOSTICS SPECIAL STYLES ─── */
     #module-diagnostics input[type="text"],
     #module-diagnostics input[type="date"],
     #module-diagnostics input[type="number"],
@@ -508,8 +470,6 @@
     .badge-u { background: #2980b9; }
     .badge-i { background: #27ae60; }
     .badge-e { background: var(--accent); }
-
-    /* ─── RESPONSIVE ─── */
     @media (max-width: 768px) {
       .main-container { padding: 20px 16px 36px; }
       .rec-grid { grid-template-columns: 1fr; }
@@ -517,7 +477,6 @@
     }
   </style>
 </head>
-
 <body>
   <header>
     <div class="header-inner">
@@ -715,24 +674,17 @@
       </section>
     </article>
 
-    <!-- ==================== MODULE STARTER (PLACEHOLDER) ==================== -->
+    <!-- ==================== STARTER (←— сюда переехало содержимое бывшего Модуля 1) ==================== -->
     <article id="module-starter" class="tab-content">
-      <div class="module-header">
-        <h2>Starter Unit — Coming Soon</h2>
-        <p style="color:var(--text-light);">Материалы стартового модуля будут добавлены в следующем обновлении.</p>
-      </div>
-    </article>
-
-    <!-- ==================== MODULE 1 ==================== -->
-    <article id="module-1" class="tab-content">
       <div class="module-header">
         <h2>Lesson Plan 1: Welcome Back! (Starter Unit)</h2>
         <div class="action-buttons">
-          <a href="#" onclick="generatePDF(event, 'lesson-content-1', 'Lesson_Plan_1.pdf')" class="btn btn-pdf">📄 Скачать PDF план урока</a>
-          <a href="#materials-section-1" class="btn btn-materials">🖨️ Дополнительные материалы</a>
+          <a href="#" onclick="generatePDF(event, 'lesson-content-s', 'Lesson_Plan_Starter.pdf')" class="btn btn-pdf">📄 Скачать PDF план урока</a>
+          <a href="#materials-section-s" class="btn btn-materials">🖨️ Дополнительные материалы</a>
         </div>
       </div>
-      <div id="lesson-content-1">
+
+      <div id="lesson-content-s">
         <section class="objectives-block">
           <h3>🎯 Learning Objectives</h3>
           <div class="objectives-grid">
@@ -766,7 +718,7 @@
           <div class="table-container"><table>
             <thead><tr><th>Время</th><th>Действия и речь учителя (T)</th><th>Действия и речь обучающихся (Ss)</th><th>Методический комментарий (CLIL &amp; 4К)</th></tr></thead>
             <tbody>
-              <tr><td class="time-col">0:00 – 1:30</td><td><strong>Phase 1: Non-verbal Tuning.</strong><br>Входит, прикладывает палец к губам ("Shhh"). Показывает карточку с улыбкой.<br><strong>T:</strong> (Шепотом) Look! I am happy. (Улыбается).<br>Меняет мимику на грустную/злую.</td><td>Молча смотрят на учителя. Копируют мимику и позы.<br><strong>Ss:</strong> (Без слов, только жестами и мимикой показывают радость, грусть, злость).</td><td>Снижение аффективного фильтра. Использование визуальных стимулов.<br><strong>Креативность:</strong> выразительность движений.</td></tr>
+              <tr><td class="time-col">0:00 – 1:30</td><td><strong>Phase 1: Non-verbal Tuning.</strong><br><strong>T:</strong> (Шепотом) Look! I am happy. (Улыбается).<br>Меняет мимику на грустную/злую.</td><td>Молча смотрят на учителя. Копируют мимику и позы.<br><strong>Ss:</strong> (Без слов, только жестами и мимикой показывают радость, грусть, злость).</td><td>Снижение аффективного фильтра. Использование визуальных стимулов.<br><strong>Креативность:</strong> выразительность движений.</td></tr>
               <tr><td class="time-col">1:30 – 3:30</td><td><strong>Phase 2: TPR &amp; Drilling.</strong><br><strong>T:</strong> How are you today? Happy? Sad?<br><strong>T:</strong> Let's play! Listen! Happy! Freeze!<br><strong>T:</strong> Angry! Freeze!</td><td>Активно двигаются по классу. При команде замирают в позе.<br><strong>Ss:</strong> (Хором) I am happy! / I am sad!<br><strong>Ss:</strong> I am angry!</td><td>TPR (Total Physical Response). Связь кинестетики и лексики.<br><strong>Кооперация:</strong> соблюдение правил игры.<br><strong>CLIL:</strong> Эмоциональный интеллект.</td></tr>
               <tr><td class="time-col">3:30 – 6:00</td><td><strong>Phase 3: Communicative Interaction.</strong><br>Достает невидимый мяч.<br><strong>T:</strong> Catch the ball! I am happy. And you, Masha? (Имитирует бросок).</td><td><strong>S1:</strong> (Ловит) I am fine! (Смотрит на S2) Petr, how are you? (Бросает).<br><strong>S2:</strong> I am brave! (Смотрит на S3) Lena, how are you?</td><td><strong>Коммуникация.</strong> Отработка Eye Contact.<br><strong>Крит. мышление:</strong> ребенок должен сообразить, кто еще не получал мяч.</td></tr>
               <tr><td class="time-col">6:00 – 7:00</td><td><strong>Phase 4: Grounding.</strong><br><strong>T:</strong> One, two, three — the ball is gone!<br><strong>T:</strong> Breathe in... and breathe out.<br><strong>T:</strong> Sit down, please. Hands on the desk.</td><td><strong>Ss:</strong> (Повторяют глубокий вдох и выдох).<br><strong>Ss:</strong> (Хором нараспев) One, two, three — I am ready, look at me!<br>Тихо садятся.</td><td>Management &amp; Transition. Ритуал завершения активности.<br><strong>Self-regulation:</strong> переход от возбуждения к концентрации.</td></tr>
@@ -824,11 +776,11 @@
         </section>
       </div>
 
-      <div id="materials-section-1" class="materials-block">
-        <h3>🖨️ Дополнительные материалы к уроку 1</h3>
-        <p>Нажмите на любое изображение, чтобы рассмотреть его поближе. Для вывода на печать нажмите кнопку ниже.</p>
-        <button onclick="printMaterials('materials-gallery-1')" class="btn btn-materials" style="margin-bottom: 20px;">Распечатать все материалы (10 шт.)</button>
-        <div class="materials-grid" id="materials-gallery-1">
+      <div id="materials-section-s" class="materials-block">
+        <h3>🖨️ Дополнительные материалы к уроку (Starter)</h3>
+        <p>Нажмите на любое изображение, чтобы рассмотреть его поближе.</p>
+        <button onclick="printMaterials('materials-gallery-s')" class="btn btn-materials" style="margin-bottom: 20px;">Распечатать все материалы (10 шт.)</button>
+        <div class="materials-grid" id="materials-gallery-s">
           <img src="https://i.postimg.cc/Ls1xDzqb/gpt-image-2-(medium)-a-A-printable-workshee.png" alt="Worksheet 1" onclick="openModal(this.src)">
           <img src="https://i.postimg.cc/R0Hgdc6M/gpt-image-2-(medium)-a-A-Rocket-Launch-ex.png" alt="Rocket Launch Activity" onclick="openModal(this.src)">
           <img src="https://i.postimg.cc/0Q1cBbDQ/gpt-image-2-(medium)-a-A-set-of-3-flashcard.png" alt="Flashcards Set" onclick="openModal(this.src)">
@@ -843,16 +795,16 @@
       </div>
     </article>
 
-    <!-- ==================== MODULE 2 ==================== -->
-    <article id="module-2" class="tab-content">
+    <!-- ==================== MODULE 1 (←— бывший Модуль 2: My Family & My House) ==================== -->
+    <article id="module-1" class="tab-content">
       <div class="module-header">
         <h2>Lesson Plan 2: My Family &amp; My House</h2>
         <div class="action-buttons">
-          <a href="#" onclick="generatePDF(event, 'lesson-content-2', 'Lesson_Plan_2.pdf')" class="btn btn-pdf">📄 Скачать PDF план урока</a>
-          <a href="#materials-section-2" class="btn btn-materials">🖨️ Дополнительные материалы</a>
+          <a href="#" onclick="generatePDF(event, 'lesson-content-1', 'Lesson_Plan_1.pdf')" class="btn btn-pdf">📄 Скачать PDF план урока</a>
+          <a href="#materials-section-1" class="btn btn-materials">🖨️ Дополнительные материалы</a>
         </div>
       </div>
-      <div id="lesson-content-2">
+      <div id="lesson-content-1">
         <section class="objectives-block">
           <h3>🎯 Learning Objectives</h3>
           <div class="objectives-grid">
@@ -934,11 +886,12 @@
           </table></div>
         </section>
       </div>
-      <div id="materials-section-2" class="materials-block">
-        <h3>🖨️ Дополнительные материалы к уроку 2</h3>
+
+      <div id="materials-section-1" class="materials-block">
+        <h3>🖨️ Дополнительные материалы к уроку 1</h3>
         <p>Нажмите на любое изображение, чтобы рассмотреть его поближе.</p>
-        <button onclick="printMaterials('materials-gallery-2')" class="btn btn-materials" style="margin-bottom: 20px;">Распечатать все материалы (11 шт.)</button>
-        <div class="materials-grid" id="materials-gallery-2">
+        <button onclick="printMaterials('materials-gallery-1')" class="btn btn-materials" style="margin-bottom: 20px;">Распечатать все материалы (11 шт.)</button>
+        <div class="materials-grid" id="materials-gallery-1">
           <img src="https://i.postimg.cc/1zLskDrk/Gemini-Generated-Image-oqobyeoqobyeoqob.png" alt="Family Members" onclick="openModal(this.src)">
           <img src="https://i.postimg.cc/D0hFZFD0/gpt-image-2-(medium)-a-Cartoon-family-chara.png" alt="Cartoon Family" onclick="openModal(this.src)">
           <img src="https://i.postimg.cc/50LbbjPW/gpt-image-2-(medium)-a-Educational-icon-set.png" alt="Icon Set" onclick="openModal(this.src)">
@@ -954,16 +907,16 @@
       </div>
     </article>
 
-    <!-- ==================== MODULE 3 ==================== -->
-    <article id="module-3" class="tab-content">
+    <!-- ==================== MODULE 2 (←— бывший Модуль 3: My Birthday Party) ==================== -->
+    <article id="module-2" class="tab-content">
       <div class="module-header">
         <h2>Lesson Plan 3: My Birthday Party (Starlight 2)</h2>
         <div class="action-buttons">
-          <a href="#" onclick="generatePDF(event, 'lesson-content-3', 'Lesson_Plan_3.pdf')" class="btn btn-pdf">📄 Скачать PDF план урока</a>
-          <a href="#materials-section-3" class="btn btn-materials">🖨️ Дополнительные материалы</a>
+          <a href="#" onclick="generatePDF(event, 'lesson-content-2', 'Lesson_Plan_2.pdf')" class="btn btn-pdf">📄 Скачать PDF план урока</a>
+          <a href="#materials-section-2" class="btn btn-materials">🖨️ Дополнительные материалы</a>
         </div>
       </div>
-      <div id="lesson-content-3">
+      <div id="lesson-content-2">
         <section class="objectives-block">
           <h3>🎯 Learning Objectives</h3>
           <div class="objectives-grid">
@@ -1045,11 +998,12 @@
           </table></div>
         </section>
       </div>
-      <div id="materials-section-3" class="materials-block">
-        <h3>🖨️ Дополнительные материалы к уроку 3</h3>
+
+      <div id="materials-section-2" class="materials-block">
+        <h3>🖨️ Дополнительные материалы к уроку 2</h3>
         <p>Нажмите на любое изображение, чтобы рассмотреть его поближе.</p>
-        <button onclick="printMaterials('materials-gallery-3')" class="btn btn-materials" style="margin-bottom: 20px;">Распечатать все материалы (11 шт.)</button>
-        <div class="materials-grid" id="materials-gallery-3">
+        <button onclick="printMaterials('materials-gallery-2')" class="btn btn-materials" style="margin-bottom: 20px;">Распечатать все материалы (11 шт.)</button>
+        <div class="materials-grid" id="materials-gallery-2">
           <img src="https://i.postimg.cc/g0jp5R6V/3-page-4.png" onclick="openModal(this.src)" alt="p4">
           <img src="https://i.postimg.cc/jSZKZvCn/3-page-5.png" onclick="openModal(this.src)" alt="p5">
           <img src="https://i.postimg.cc/CxmYmJdf/3-page-6.png" onclick="openModal(this.src)" alt="p6">
@@ -1065,16 +1019,16 @@
       </div>
     </article>
 
-    <!-- ==================== MODULE 4 ==================== -->
-    <article id="module-4" class="tab-content">
+    <!-- ==================== MODULE 3 (←— бывший Модуль 4: My Body & Health) ==================== -->
+    <article id="module-3" class="tab-content">
       <div class="module-header">
         <h2>Lesson Plan 4: My Body &amp; Health (Starlight 2, Module 3)</h2>
         <div class="action-buttons">
-          <a href="#" onclick="generatePDF(event, 'lesson-content-4', 'Lesson_Plan_4.pdf')" class="btn btn-pdf">📄 Скачать PDF план урока</a>
-          <a href="#materials-section-4" class="btn btn-materials">🖨️ Дополнительные материалы</a>
+          <a href="#" onclick="generatePDF(event, 'lesson-content-3', 'Lesson_Plan_3.pdf')" class="btn btn-pdf">📄 Скачать PDF план урока</a>
+          <a href="#materials-section-3" class="btn btn-materials">🖨️ Дополнительные материалы</a>
         </div>
       </div>
-      <div id="lesson-content-4">
+      <div id="lesson-content-3">
         <section class="objectives-block">
           <h3>🎯 Learning Objectives</h3>
           <div class="objectives-grid">
@@ -1096,6 +1050,7 @@
             </div>
           </div>
         </section>
+
         <section class="stage-block">
           <h3 class="stage-title stage-engage">⚡ STAGE 1: ENGAGE — 7 минут</h3>
           <div class="table-container"><table>
@@ -1107,6 +1062,7 @@
             </tbody>
           </table></div>
         </section>
+
         <section class="stage-block">
           <h3 class="stage-title stage-explore">🔍 STAGE 2: EXPLORE — 10 минут</h3>
           <div class="table-container"><table>
@@ -1118,6 +1074,7 @@
             </tbody>
           </table></div>
         </section>
+
         <section class="stage-block">
           <h3 class="stage-title stage-explain">💡 STAGE 3: EXPLAIN — 8 минут</h3>
           <div class="table-container"><table>
@@ -1129,6 +1086,7 @@
             </tbody>
           </table></div>
         </section>
+
         <section class="stage-block">
           <h3 class="stage-title stage-elaborate">🚀 STAGE 4: ELABORATE — 15 минут</h3>
           <div class="table-container"><table>
@@ -1140,6 +1098,7 @@
             </tbody>
           </table></div>
         </section>
+
         <section class="stage-block">
           <h3 class="stage-title stage-evaluate">✅ STAGE 5: EVALUATE — 5 минут</h3>
           <div class="table-container"><table>
@@ -1151,10 +1110,11 @@
           </table></div>
         </section>
       </div>
-      <div id="materials-section-4" class="materials-block">
-        <h3>🖨️ Дополнительные материалы к уроку 4</h3>
-        <button onclick="printMaterials('materials-gallery-4')" class="btn btn-materials" style="margin-bottom: 20px;">Распечатать все материалы (10 шт.)</button>
-        <div class="materials-grid" id="materials-gallery-4">
+
+      <div id="materials-section-3" class="materials-block">
+        <h3>🖨️ Дополнительные материалы к уроку 3</h3>
+        <button onclick="printMaterials('materials-gallery-3')" class="btn btn-materials" style="margin-bottom: 20px;">Распечатать все материалы (10 шт.)</button>
+        <div class="materials-grid" id="materials-gallery-3">
           <img src="https://i.postimg.cc/rsVN7d9h/4-1.png" onclick="openModal(this.src)" alt="4-1">
           <img src="https://i.postimg.cc/j2x4BWXV/4-2.png" onclick="openModal(this.src)" alt="4-2">
           <img src="https://i.postimg.cc/NFskZy4q/4-3.png" onclick="openModal(this.src)" alt="4-3">
@@ -1169,16 +1129,16 @@
       </div>
     </article>
 
-    <!-- ==================== MODULE 5 ==================== -->
-    <article id="module-5" class="tab-content">
+    <!-- ==================== MODULE 4 (←— бывший Модуль 5: The Talent Show) ==================== -->
+    <article id="module-4" class="tab-content">
       <div class="module-header">
         <h2>Lesson Plan 5: The Talent Show (Starlight 2, Module 4)</h2>
         <div class="action-buttons">
-          <a href="#" onclick="generatePDF(event, 'lesson-content-5', 'Lesson_Plan_5.pdf')" class="btn btn-pdf">📄 Скачать PDF план урока</a>
-          <a href="#materials-section-5" class="btn btn-materials">🖨️ Дополнительные материалы</a>
+          <a href="#" onclick="generatePDF(event, 'lesson-content-4', 'Lesson_Plan_4.pdf')" class="btn btn-pdf">📄 Скачать PDF план урока</a>
+          <a href="#materials-section-4" class="btn btn-materials">🖨️ Дополнительные материалы</a>
         </div>
       </div>
-      <div id="lesson-content-5">
+      <div id="lesson-content-4">
         <section class="objectives-block">
           <h3>🎯 Learning Objectives</h3>
           <div class="objectives-grid">
@@ -1199,6 +1159,7 @@
             </div>
           </div>
         </section>
+
         <section class="stage-block">
           <h3 class="stage-title stage-engage">⚡ STAGE 1: ENGAGE — 7 минут</h3>
           <div class="table-container"><table>
@@ -1210,6 +1171,7 @@
             </tbody>
           </table></div>
         </section>
+
         <section class="stage-block">
           <h3 class="stage-title stage-explore">🔍 STAGE 2: EXPLORE — 10 минут</h3>
           <div class="table-container"><table>
@@ -1221,6 +1183,7 @@
             </tbody>
           </table></div>
         </section>
+
         <section class="stage-block">
           <h3 class="stage-title stage-explain">💡 STAGE 3: EXPLAIN — 8 минут</h3>
           <div class="table-container"><table>
@@ -1232,6 +1195,7 @@
             </tbody>
           </table></div>
         </section>
+
         <section class="stage-block">
           <h3 class="stage-title stage-elaborate">🚀 STAGE 4: ELABORATE — 15 минут</h3>
           <div class="table-container"><table>
@@ -1243,6 +1207,7 @@
             </tbody>
           </table></div>
         </section>
+
         <section class="stage-block">
           <h3 class="stage-title stage-evaluate">✅ STAGE 5: EVALUATE — 5 минут</h3>
           <div class="table-container"><table>
@@ -1255,10 +1220,11 @@
           </table></div>
         </section>
       </div>
-      <div id="materials-section-5" class="materials-block">
-        <h3>🖨️ Дополнительные материалы к уроку 5</h3>
-        <button onclick="printMaterials('materials-gallery-5')" class="btn btn-materials" style="margin-bottom: 20px;">Распечатать все материалы (9 шт.)</button>
-        <div class="materials-grid" id="materials-gallery-5">
+
+      <div id="materials-section-4" class="materials-block">
+        <h3>🖨️ Дополнительные материалы к уроку 4</h3>
+        <button onclick="printMaterials('materials-gallery-4')" class="btn btn-materials" style="margin-bottom: 20px;">Распечатать все материалы (9 шт.)</button>
+        <div class="materials-grid" id="materials-gallery-4">
           <img src="https://i.postimg.cc/brYkvKW7/5-1.png" onclick="openModal(this.src)" alt="5-1">
           <img src="https://i.postimg.cc/G2xvdc7Y/5-2.png" onclick="openModal(this.src)" alt="5-2">
           <img src="https://i.postimg.cc/tTjFK15y/5-3.png" onclick="openModal(this.src)" alt="5-3">
@@ -1272,16 +1238,16 @@
       </div>
     </article>
 
-    <!-- ==================== MODULE 6: MAGIC OF NATURE ==================== -->
-    <article id="module-6" class="tab-content">
+    <!-- ==================== MODULE 5 (←— бывший Модуль 6: Magic of Nature) ==================== -->
+    <article id="module-5" class="tab-content">
       <div class="module-header">
         <h2>Lesson Plan 6: The Magic of Nature (Starlight 2, Module 5)</h2>
         <div class="action-buttons">
-          <a href="#" onclick="generatePDF(event, 'lesson-content-6', 'Lesson_Plan_6.pdf')" class="btn btn-pdf">📄 Скачать PDF план урока</a>
-          <a href="#materials-section-6" class="btn btn-materials">🖨️ Дополнительные материалы</a>
+          <a href="#" onclick="generatePDF(event, 'lesson-content-5', 'Lesson_Plan_5.pdf')" class="btn btn-pdf">📄 Скачать PDF план урока</a>
+          <a href="#materials-section-5" class="btn btn-materials">🖨️ Дополнительные материалы</a>
         </div>
       </div>
-      <div id="lesson-content-6">
+      <div id="lesson-content-5">
         <section class="objectives-block">
           <h3>🎯 Learning Objectives</h3>
           <div class="objectives-grid">
@@ -1301,6 +1267,7 @@
             </div>
           </div>
         </section>
+
         <section class="stage-block">
           <h3 class="stage-title stage-engage">⚡ STAGE 1: ENGAGE — 7 минут</h3>
           <div class="table-container"><table>
@@ -1312,6 +1279,7 @@
             </tbody>
           </table></div>
         </section>
+
         <section class="stage-block">
           <h3 class="stage-title stage-explore">🔍 STAGE 2: EXPLORE — 10 минут</h3>
           <div class="table-container"><table>
@@ -1323,6 +1291,7 @@
             </tbody>
           </table></div>
         </section>
+
         <section class="stage-block">
           <h3 class="stage-title stage-explain">💡 STAGE 3: EXPLAIN — 8 минут</h3>
           <div class="table-container"><table>
@@ -1334,6 +1303,7 @@
             </tbody>
           </table></div>
         </section>
+
         <section class="stage-block">
           <h3 class="stage-title stage-elaborate">🚀 STAGE 4: ELABORATE — 15 минут</h3>
           <div class="table-container"><table>
@@ -1345,6 +1315,7 @@
             </tbody>
           </table></div>
         </section>
+
         <section class="stage-block">
           <h3 class="stage-title stage-evaluate">✅ STAGE 5: EVALUATE — 5 минут</h3>
           <div class="table-container"><table>
@@ -1357,10 +1328,11 @@
           </table></div>
         </section>
       </div>
-      <div id="materials-section-6" class="materials-block">
-        <h3>🖨️ Дополнительные материалы к уроку 6</h3>
-        <button onclick="printMaterials('materials-gallery-6')" class="btn btn-materials" style="margin-bottom: 20px;">Распечатать все материалы (9 шт.)</button>
-        <div class="materials-grid" id="materials-gallery-6">
+
+      <div id="materials-section-5" class="materials-block">
+        <h3>🖨️ Дополнительные материалы к уроку 5</h3>
+        <button onclick="printMaterials('materials-gallery-5')" class="btn btn-materials" style="margin-bottom: 20px;">Распечатать все материалы (9 шт.)</button>
+        <div class="materials-grid" id="materials-gallery-5">
           <img src="https://i.postimg.cc/8CZxzryL/1.png" onclick="openModal(this.src)" alt="1">
           <img src="https://i.postimg.cc/xdfWQPPM/2.png" onclick="openModal(this.src)" alt="2">
           <img src="https://i.postimg.cc/0NkLvCC7/3.png" onclick="openModal(this.src)" alt="3">
@@ -1374,12 +1346,245 @@
       </div>
     </article>
 
-    <!-- ==================== MODULE 7: WEATHER ==================== -->
+    <!-- ==================== MODULE 6 (←— бывший Модуль 7: Weather) ==================== -->
+    <article id="module-6" class="tab-content">
+
+    <div class="module-header">
+        <h2>Lesson Plan 6: Yummy or Yuck? (Starlight 2, Module 6)</h2>
+        <div class="action-buttons">
+            <a href="#" onclick="generatePDF(event, 'lesson-content-6', 'Lesson_Plan_6_Yummy.pdf')" class="btn btn-pdf">📄 Скачать PDF план урока</a>
+            <a href="#materials-section-6" class="btn btn-materials">🖨️ Дополнительные материалы</a>
+        </div>
+    </div>
+
+    <div id="lesson-content-6">
+        <section class="objectives-block">
+            <h3>🎯 Learning Objectives</h3>
+            <div class="objectives-grid">
+                <div class="obj-card">
+                    <h4>Языковые (Language)</h4>
+                    <ul>
+                        <li><strong>Vocabulary:</strong> Сладости (chocolate, cake, juice, jam, lollipops). Полезная еда (carrots, oranges, bananas, potatoes).</li>
+                        <li><strong>Grammar:</strong> Present Simple (preferences): I like... / I don't like... General Question: Do you like...? — Yes, I do. / No, I don't.</li>
+                    </ul>
+                </div>
+                <div class="obj-card">
+                    <h4>Предметные (CLIL &amp; 4К)</h4>
+                    <ul>
+                        <li><strong>Culture:</strong> Знакомство с традициями: Итальянское джелато vs Английское мороженое.</li>
+                        <li><strong>Health:</strong> Различение "Sweet Tooth" (сладкоежки) и "Healthy Food" (полезная еда).</li>
+                        <li><strong>4K:</strong> Critical Thinking, Agency, Collaboration, Creativity.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="stage-block">
+            <h3 class="stage-title stage-engage">⚡ STAGE 1: ENGAGE (Вовлечение) — 7 минут</h3>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Время</th>
+                            <th>Действия и речь учителя (T)</th>
+                            <th>Действия и речь обучающихся (Ss)</th>
+                            <th>Методический комментарий (CLIL &amp; 4К)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="time-col">0:00 – 2:00</td>
+                            <td><strong>Phase 1: The Giant Awakens.</strong><br><strong>T:</strong> (Голос ниже, тяжелые шаги). Hello! I am a GIANT. A very hungry Giant!<br><strong>T:</strong> (Стучит по зубу). Look at my tooth! Ding! I have got a Sweet Tooth! I love sweet food!</td>
+                            <td><strong>Ss:</strong> Переходят в состояние, копируя позу великана.<br><strong>Ss:</strong> Считывают идиому Sweet Tooth через жест, понимая концепт без перевода.</td>
+                            <td><strong>Neuromodulation &amp; Cultural Scaffolding:</strong> Смена роли снижает тревожность. Вводится идиоматический пласт языка через визуальную метафору.</td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">2:00 – 4:00</td>
+                            <td><strong>Phase 2: The Taste Lab.</strong><br><strong>T:</strong> (Имитирует шоколад). Chocolate! Crunch! Mmm! Yummy! I like chocolate! (Гладят живот).<br><strong>T:</strong> (Имитирует лимон). A lemon! Bite! (Резко кривится). Yuck! I don't like lemons! (Отталкивает руками).</td>
+                            <td><strong>Ss:</strong> Рефлекторно морщатся или улыбаются вслед за учителем.<br><strong>Ss:</strong> Физически проживают отрицание и утверждение всем телом.</td>
+                            <td><strong>Embodied Cognition:</strong> Мы кодируем <em>I like</em> как расслабление, а <em>I don't like</em> как мышечный зажим. Грамматика становится «физиологичной».</td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">4:00 – 7:00</td>
+                            <td><strong>Phase 3: The Yummy/Yuck Test.</strong><br><strong>T:</strong> Giants, show me! Cake! → <strong>Ss:</strong> Yummy!<br><strong>T:</strong> Juice! → <strong>Ss:</strong> Yummy!<br><strong>T:</strong> (Провокация) Carrots!<br><strong>T:</strong> Oh! Masha likes carrots, but Dima says Yuck! That's okay!</td>
+                            <td><strong>Ss:</strong> Гладят животы или выражают протест в зависимости от личных предпочтений.<br><strong>Ss:</strong> Принимают самостоятельное решение.</td>
+                            <td><strong>4K — Critical Thinking &amp; Agency:</strong> Провокация заставляет ребенка совершить внутренний выбор, развивая субъектность и эмоциональный интеллект.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="stage-block">
+            <h3 class="stage-title stage-explore">🔍 STAGE 2: EXPLORE (Исследование) — 10 минут</h3>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Время</th>
+                            <th>Действия и речь учителя (T)</th>
+                            <th>Действия и речь обучающихся (Ss)</th>
+                            <th>Методический комментарий (CLIL &amp; 4К)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="time-col">0:00 – 2:00</td>
+                            <td><strong>Phase 1: Notebook Setup.</strong><br><strong>T:</strong> Draw a line. (Показывает, как разделить страницу).<br><strong>T:</strong> On the left: draw a Tooth. On the right: draw a Strong Arm.</td>
+                            <td><strong>Ss:</strong> Открывают тетради, разделяют страницу линией.<br><strong>Ss:</strong> Рисуют пиктограммы (зуб и бицепс) вверху колонок.</td>
+                            <td><strong>Spatial Organization:</strong> Самостоятельное создание таблицы развивает навыки планирования пространства листа.</td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">2:00 – 6:00</td>
+                            <td><strong>Phase 2: Sorting Dictation.</strong><br><strong>T:</strong> (Показывает "Apple"). Where is the apple? Write APPLE under the Strong Arm.<br><strong>T:</strong> (Показывает "Candy"). And the candy? Write CANDY under the Tooth.</td>
+                            <td><strong>Ss:</strong> <em>Apple is for the body!</em> Записывают слово в нужную колонку.<br><strong>Ss:</strong> <em>Candy is for the sweet tooth!</em> Фиксируют слово слева.</td>
+                            <td><strong>CLIL (Biology) &amp; Literacy:</strong> Письмо как результат анализа. Ребенок соотносит категорию продукта с его написанием.</td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">6:00 – 10:00</td>
+                            <td><strong>Phase 3: The "Self-Check" Challenge.</strong><br><strong>T:</strong> (Закрывает часть слов). Check your spelling!<br><strong>T:</strong> Look at your friend's book. Is it correct? Give a green star for 5 correct words!</td>
+                            <td><strong>Ss:</strong> Сверяют записи с доской.<br><strong>Ss:</strong> Обмениваются тетрадями. (Шепотом) C-A-N-D-Y. Yes! Correct!<br><strong>Ss:</strong> Рисуют зеленую звездочку.</td>
+                            <td><strong>4K — Collaboration &amp; Critical Thinking:</strong> Взаимопроверка учит замечать детали в безопасной среде. Формируется учебная ответственность.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="stage-block">
+            <h3 class="stage-title stage-explain">💡 STAGE 3: EXPLAIN (Объяснение) — 8 минут</h3>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Время</th>
+                            <th>Действия и речь учителя (T)</th>
+                            <th>Действия и речь обучающихся (Ss)</th>
+                            <th>Методический комментарий (CLIL &amp; 4К)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="time-col">0:00 – 4:00</td>
+                            <td><strong>Phase 1: The World Tour.</strong><br><strong>T:</strong> (Рисует Италию). Look! Italy. In Italy, ice cream is Gelato!<br><strong>T:</strong> (Рисует рожок). In the UK, it's a Flake! A chocolate stick.<br><strong>T:</strong> I like Gelato! (Вопросительно смотрит на класс).</td>
+                            <td><strong>Ss:</strong> С интересом следят за рисованием.<br><strong>Ss:</strong> (Хором) Gelato! Flake!<br><strong>Ss:</strong> Сравнивают мороженое со своим опытом.</td>
+                            <td><strong>Cultural CLIL:</strong> Знание о Gelato и Flake дает контекст реального мира, делая язык инструментом познания.</td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">4:00 – 7:00</td>
+                            <td><strong>Phase 2: The Grammar Target.</strong><br><strong>T:</strong> Dima, DO YOU LIKE gelato? ⤴️ (Рисует стрелку вверх, показывает 👍). Yes, I DO!<br><strong>T:</strong> Masha, DO YOU LIKE onions? ⤴️ (Морщится 👎). No, I DON'T!</td>
+                            <td><strong>Ss:</strong> Наблюдают за мимикой. Отвечают с жестами: 👍 / 👎.<br><strong>Ss:</strong> Утрируют восходящую интонацию в вопросе.</td>
+                            <td><strong>Grammar as Lexical Chunks:</strong> Интонационная стрелка помогает визуализировать мелодику вопроса как неделимой единицы смысла.</td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">7:00 – 10:00</td>
+                            <td><strong>Phase 3: Ping-Pong Drill.</strong><br><strong>T:</strong> Group A, ask about CAKE! Group B, answer!<br><strong>T:</strong> Group A, ask about SPIDERS!</td>
+                            <td><strong>Group A:</strong> Do you like cake? ⤴️<br><strong>Group B:</strong> (Гладят животы) Yes, I do!<br><strong>Group A:</strong> Do you like SPIDERS? ⤴️<br><strong>Group B:</strong> (Скрещивают руки) No, I don't!</td>
+                            <td><strong>Lowering Affective Filter:</strong> Хоровая отработка снимает барьер.<br><strong>Recycling:</strong> Слово <em>spiders</em> активирует старую лексику.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="stage-block">
+            <h3 class="stage-title stage-elaborate">🚀 STAGE 4: ELABORATE (Разработка / Практика) — 15 минут</h3>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Время</th>
+                            <th>Действия и речь учителя (T)</th>
+                            <th>Действия и речь обучающихся (Ss)</th>
+                            <th>Методический комментарий (CLIL &amp; 4К)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="time-col">0:00 – 5:00</td>
+                            <td><strong>Phase 1: Menu Creation.</strong><br><strong>T:</strong> Let's make a Menu! Draw 3 Yummy foods! Write the names. Use the board!<br><strong>T:</strong> (Ходит по классу, поощряя выбор).</td>
+                            <td><strong>Ss:</strong> Складывают листы книжкой, рисуют 3 любимых продукта.<br><strong>Ss:</strong> Списывают названия с доски.</td>
+                            <td><strong>4K — Creativity &amp; Agency:</strong> Ребенок сам выбирает контент. Списывание с доски снимает когнитивную нагрузку при письме.</td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">5:00 – 10:00</td>
+                            <td><strong>Phase 2: The Survey.</strong><br><strong>T:</strong> Stand up! Take your menus. Talk to 3 friends!<br><strong>T:</strong> YES = High Five ✋! NO = Shrug 🤷.</td>
+                            <td><strong>Ss:</strong> Перемещаются по классу.<br><strong>S1:</strong> Do you like cake? ⤴️<br><strong>S2:</strong> Yes, I do! ✋ / No, I don't! 🤷</td>
+                            <td><strong>Authentic Communication:</strong> Жесты превращают диалог в азартный поиск совпадений. TPR-подкрепление снижает барьер.</td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">10:00 – 13:00</td>
+                            <td><strong>Phase 3: The Reporter.</strong><br><strong>T:</strong> Sit down, Giants!<br><strong>T:</strong> Dima, does Masha like chocolate? Anya, who likes juice?</td>
+                            <td><strong>Ss:</strong> Занимают места. Отвечают на вопросы о партнерах.<br><strong>Ss:</strong> Слушают ответы одноклассников, сверяя со своим опытом.</td>
+                            <td><strong>Active Listening Check:</strong> Приучает запоминать ответ партнера. Мягкий ввод формы 3-го лица (likes) для аудирования.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="stage-block">
+            <h3 class="stage-title stage-evaluate">✅ STAGE 5: EVALUATE (Оценка) — 5 минут</h3>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Время</th>
+                            <th>Действия и речь учителя (T)</th>
+                            <th>Действия и речь обучающихся (Ss)</th>
+                            <th>Методический комментарий (CLIL &amp; 4К)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="time-col">0:00 – 3:00</td>
+                            <td><strong>Phase 1: Yes/No Chairs.</strong><br><strong>T:</strong> If it's YES, I DO → stand tall! If it's NO, I DON'T → sit down!<br><strong>T:</strong> Do you like cake? Do you like... FROGS? 🐸 Do you like spiders? 🕷️</td>
+                            <td><strong>Ss:</strong> Вскакивают на ноги при положительном ответе.<br><strong>Ss:</strong> Резко садятся при «страшных» словах.</td>
+                            <td><strong>Formative Assessment:</strong> Слова-подвохи (frogs, spiders) проверяют, что дети декодируют значение, а не просто копируют интонацию.</td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">3:00 – 4:30</td>
+                            <td><strong>Phase 2: The Missing Letter.</strong><br><strong>T:</strong> Look! The Hungry Giant ate the letters!<br><strong>T:</strong> (Пишет: C  *K E). Help me!<br><strong>T:</strong> (Пишет: J*  I C E).</td>
+                            <td><strong>Ss:</strong> Успокаиваются. Выкрикивают буквы: A! Cake! U! Juice!<br><strong>Ss:</strong> Наблюдают за восстановлением слов.</td>
+                            <td><strong>Phonics &amp; Sight Words:</strong> Тренировка визуального распознавания слов. Профилактика ошибок при письме.</td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">4:30 – 5:00</td>
+                            <td><strong>Phase 3: The Closure.</strong><br><strong>T:</strong> You are super smart! The Giant is full! (Гладит живот).<br><strong>T:</strong> Goodbye, everyone!</td>
+                            <td><strong>Ss:</strong> Goodbye!</td>
+                            <td><strong>Closure:</strong> Возвращение к персонажу Великана дает чувство завершенности и успеха («я накормил Великана»).</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+
+    <div id="materials-section-6" class="materials-block">
+        <h3>🖨️ Дополнительные материалы к уроку 6</h3>
+        <p>Нажмите на любое изображение, чтобы рассмотреть его поближе. Для вывода на печать нажмите кнопку ниже.</p>
+        <button onclick="printMaterials('materials-gallery-6')" class="btn btn-materials" style="margin-bottom: 20px;">Распечатать все материалы (11 шт.)</button>
+        <div class="materials-grid" id="materials-gallery-6">
+            <img src="https://i.postimg.cc/sgwbY8rn/6-1.png" alt="Yummy or Yuck Page 1" onclick="openModal(this.src)">
+            <img src="https://i.postimg.cc/htpNLwB2/6-2.png" alt="Yummy or Yuck Page 2" onclick="openModal(this.src)">
+            <img src="https://i.postimg.cc/y8v2m5Hv/6-3.png" alt="Yummy or Yuck Page 3" onclick="openModal(this.src)">
+            <img src="https://i.postimg.cc/Gmq6FNCK/6-4.png" alt="Yummy or Yuck Page 4" onclick="openModal(this.src)">
+            <img src="https://i.postimg.cc/Z5VX8gSd/6-5.png" alt="Yummy or Yuck Page 5" onclick="openModal(this.src)">
+            <img src="https://i.postimg.cc/3xnzX6TD/6-6.png" alt="Yummy or Yuck Page 6" onclick="openModal(this.src)">
+            <img src="https://i.postimg.cc/FH92Jv2b/gpt-image-2-(medium)-a-Handout-Giant-s-R.png" alt="Giant's Handout" onclick="openModal(this.src)">
+            <img src="https://i.postimg.cc/qvk9Cr9G/gpt-image-2-(medium)-a-Restaurant-Role-Pla.png" alt="Restaurant Role Play" onclick="openModal(this.src)">
+            <img src="https://i.postimg.cc/g2N1V5W1/gpt-image-2-(medium)-a-novyj-rabocij-list.png" alt="Worksheet 1" onclick="openModal(this.src)">
+            <img src="https://i.postimg.cc/nh0N45J6/gpt-image-2-(medium)-a-novyj-rabocij-list-b.png" alt="Worksheet 2" onclick="openModal(this.src)">
+            <img src="https://i.postimg.cc/1zX2JHmj/gpt-image-2-(medium)-a-rabocij-list-Heade.png" alt="Worksheet Header" onclick="openModal(this.src)">
+        </div>
+    </div>
+</article>
+
     <article id="module-7" class="tab-content">
       <div class="module-header">
         <h2>Lesson Plan 7: What's the Weather Like? (Starlight 2, Module 7)</h2>
         <div class="action-buttons">
-          <a href="#" onclick="generatePDF(event, 'lesson-content-7', 'Lesson_Plan_7_Weather.pdf')" class="btn btn-pdf">📄 Скачать PDF план урока</a>
+          <a href="#" onclick="generatePDF(event, 'lesson-content-7', 'Lesson_Plan_6.pdf')" class="btn btn-pdf">📄 Скачать PDF план урока</a>
           <a href="#materials-section-7" class="btn btn-materials">🖨️ Дополнительные материалы</a>
         </div>
       </div>
@@ -1403,6 +1608,7 @@
             </div>
           </div>
         </section>
+
         <section class="stage-block">
           <h3 class="stage-title stage-engage">⚡ STAGE 1: ENGAGE — 7 минут</h3>
           <div class="table-container"><table>
@@ -1414,6 +1620,7 @@
             </tbody>
           </table></div>
         </section>
+
         <section class="stage-block">
           <h3 class="stage-title stage-explore">🔍 STAGE 2: EXPLORE — 10 минут</h3>
           <div class="table-container"><table>
@@ -1425,6 +1632,7 @@
             </tbody>
           </table></div>
         </section>
+
         <section class="stage-block">
           <h3 class="stage-title stage-explain">💡 STAGE 3: EXPLAIN — 8 минут</h3>
           <div class="table-container"><table>
@@ -1436,17 +1644,19 @@
             </tbody>
           </table></div>
         </section>
+
         <section class="stage-block">
           <h3 class="stage-title stage-elaborate">🚀 STAGE 4: ELABORATE — 15 минут</h3>
           <div class="table-container"><table>
             <thead><tr><th>Время</th><th>Учитель (T)</th><th>Обучающиеся (Ss)</th><th>Комментарий</th></tr></thead>
             <tbody>
-              <tr><td class="time-col">0:00 – 4:00</td><td><strong>Phase 1: The Blueprint.</strong><br>Шаблон: 1. My favourite season is __. 2. It is __. 3. I am __ing.</td><td>Изучают структуру. Выбирают из «Меню действий» (skiing, swimming) глагол.</td><td><strong>Scaffolding:</strong> Шаблон работает как навигатор.</td></tr>
+              <tr><td class="time-col">0:00 – 4:00</td><td><strong>Phase 1: The Blueprint.</strong><br>Шаблон: 1. My favourite season is **. 2. It is** . 3. I am __ing.</td><td>Изучают структуру. Выбирают из «Меню действий» (skiing, swimming) глагол.</td><td><strong>Scaffolding:</strong> Шаблон работает как навигатор.</td></tr>
               <tr><td class="time-col">4:00 – 11:00</td><td><strong>Phase 2: The Art Studio.</strong><br>Draw your season! Draw YOU! (Помогает со спеллингом).</td><td>Рисуют себя внутри сезона. Заполняют пропуски в шаблоне.</td><td><strong>Differentiation:</strong> Разноуровневое обучение.</td></tr>
               <tr><td class="time-col">11:00 – 15:00</td><td><strong>Phase 3: The Exhibition.</strong><br>Show your card to your partner. Say: "Good job!"</td><td>S1: My favourite season is winter. It is cold. I am skiing! S2: Wow! Good job!</td><td><strong>4K — Communication:</strong> Текст пишется, чтобы быть прочитанным.</td></tr>
             </tbody>
           </table></div>
         </section>
+
         <section class="stage-block">
           <h3 class="stage-title stage-evaluate">✅ STAGE 5: EVALUATE — 5 минут</h3>
           <div class="table-container"><table>
@@ -1459,8 +1669,9 @@
           </table></div>
         </section>
       </div>
+
       <div id="materials-section-7" class="materials-block">
-        <h3>🖨️ Дополнительные материалы к уроку 7</h3>
+        <h3>🖨️ Дополнительные материалы к уроку 6</h3>
         <button onclick="printMaterials('materials-gallery-7')" class="btn btn-materials" style="margin-bottom: 20px;">Распечатать все материалы (9 шт.)</button>
         <div class="materials-grid" id="materials-gallery-7">
           <img src="https://i.postimg.cc/Pxsm7XbZ/7-1.png" onclick="openModal(this.src)" alt="7-1">
@@ -1476,12 +1687,11 @@
       </div>
     </article>
 
-    <!-- ==================== MODULE 8: CLOTHING ==================== -->
     <article id="module-8" class="tab-content">
       <div class="module-header">
         <h2>Lesson Plan 8: The Scarecrow's Wardrobe (Starlight 2, Module 8)</h2>
         <div class="action-buttons">
-          <a href="#" onclick="generatePDF(event, 'lesson-content-8', 'Lesson_Plan_8_Clothing.pdf')" class="btn btn-pdf">📄 Скачать PDF план урока</a>
+          <a href="#" onclick="generatePDF(event, 'lesson-content-8', 'Lesson_Plan_7.pdf')" class="btn btn-pdf">📄 Скачать PDF план урока</a>
           <a href="#materials-section-8" class="btn btn-materials">🖨️ Дополнительные материалы</a>
         </div>
       </div>
@@ -1505,6 +1715,7 @@
             </div>
           </div>
         </section>
+
         <section class="stage-block">
           <h3 class="stage-title stage-engage">⚡ STAGE 1: ENGAGE — 7 минут</h3>
           <div class="table-container"><table>
@@ -1516,6 +1727,7 @@
             </tbody>
           </table></div>
         </section>
+
         <section class="stage-block">
           <h3 class="stage-title stage-explore">🔍 STAGE 2: EXPLORE — 10 минут</h3>
           <div class="table-container"><table>
@@ -1527,6 +1739,7 @@
             </tbody>
           </table></div>
         </section>
+
         <section class="stage-block">
           <h3 class="stage-title stage-explain">💡 STAGE 3: EXPLAIN — 8 минут</h3>
           <div class="table-container"><table>
@@ -1538,6 +1751,7 @@
             </tbody>
           </table></div>
         </section>
+
         <section class="stage-block">
           <h3 class="stage-title stage-elaborate">🚀 STAGE 4: ELABORATE — 15 минут</h3>
           <div class="table-container"><table>
@@ -1549,6 +1763,7 @@
             </tbody>
           </table></div>
         </section>
+
         <section class="stage-block">
           <h3 class="stage-title stage-evaluate">✅ STAGE 5: EVALUATE — 5 минут</h3>
           <div class="table-container"><table>
@@ -1561,8 +1776,9 @@
           </table></div>
         </section>
       </div>
+
       <div id="materials-section-8" class="materials-block">
-        <h3>🖨️ Дополнительные материалы к уроку 8</h3>
+        <h3>🖨️ Дополнительные материалы к уроку 7</h3>
         <button onclick="printMaterials('materials-gallery-8')" class="btn btn-materials" style="margin-bottom: 20px;">Распечатать все материалы (10 шт.)</button>
         <div class="materials-grid" id="materials-gallery-8">
           <img src="https://i.postimg.cc/YqTFy2zX/8-1.png" onclick="openModal(this.src)" alt="8-1">
@@ -1857,7 +2073,6 @@
       setTimeout(() => { printWindow.focus(); printWindow.print(); }, 1000);
     }
 
-    // Keyboard close modal
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
   </script>
 </body>
